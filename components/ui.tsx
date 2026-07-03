@@ -333,12 +333,6 @@ export function GalleryGrid({ category = "All" }: { category?: string }) {
               />
             )}
           </div>
-          <div className="p-5">
-            <p className="text-sm font-bold uppercase tracking-[.18em] text-primary">
-              {g.category}
-            </p>
-            <h3 className="mt-2 font-bold">{g.title}</h3>
-          </div>
         </div>
       ))}
     </div>
