@@ -9,10 +9,23 @@ export default function Page() {
       <Section title="Get In Touch">
         <div className="grid gap-8 md:grid-cols-2">
           <div className="space-y-3 text-white/75">
-            <p>Phone: +234 000 000 0000</p>
-            <p>WhatsApp: +234 000 000 0000</p>
-            <p>Email: bookings@deejaytimz.com</p>
-            <p>Social: Instagram • TikTok • YouTube</p>
+            <p>Phone: +2348062804291</p>
+            <p>WhatsApp: +2348062804291</p>
+            <p>Email: deejaytimz@gmail.com</p>
+            <div className="flex flex-wrap gap-3 pt-2">
+              <a
+                href="https://www.facebook.com/deejaytimz"
+                className="rounded-full border border-white/15 px-5 py-2 font-bold text-white transition hover:border-primary hover:text-primary"
+              >
+                Facebook
+              </a>
+              <a
+                href="https://www.instagram.com/deejaytimz"
+                className="rounded-full border border-white/15 px-5 py-2 font-bold text-white transition hover:border-primary hover:text-primary"
+              >
+                Instagram
+              </a>
+            </div>
             <iframe
               title="Google Map"
               className="h-72 w-full rounded-3xl"
