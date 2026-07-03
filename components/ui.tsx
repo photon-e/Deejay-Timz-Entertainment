@@ -107,6 +107,12 @@ export function Footer() {
             <Button href="/contact" alt>
               Talk To Us
             </Button>
+            <Button href="https://www.facebook.com/deejaytimz" alt>
+              Facebook
+            </Button>
+            <Button href="https://www.instagram.com/deejaytimz" alt>
+              Instagram
+            </Button>
           </div>
         </div>
         <div className="grid gap-8 sm:grid-cols-3 lg:grid-cols-3">
@@ -134,10 +140,10 @@ export function Footer() {
           <span className="font-bold text-white">
             Deejay Timz Entertainment Ltd
           </span>{" "}
-          • Lagos, Nigeria
+          • Abuja, Nigeria
         </p>
         <p>
-          DJ in Lagos • Wedding DJ Lagos • Event DJ Nigeria • DJ Academy Nigeria
+          DJ in Abuja • Wedding DJ Abuja • Event DJ Nigeria • DJ Academy Nigeria
         </p>
       </div>
     </footer>
@@ -362,7 +368,7 @@ export function Testimonials() {
 export function WhatsApp() {
   return (
     <a
-      href="https://wa.me/2340000000000"
+      href="https://wa.me/2348062804291"
       className="fixed bottom-5 right-5 z-50 rounded-full bg-primary px-5 py-3 font-black text-black shadow-glow transition hover:scale-105"
     >
       WhatsApp
