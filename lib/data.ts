@@ -67,6 +67,7 @@ export const categories = [
   "Concerts",
   "Religious Events",
 ];
+export const galleryCategories = [...categories, "Video"];
 export const courses = [
   "Beginner DJ Course",
   "Intermediate DJ Course",
@@ -79,25 +80,37 @@ export const gallery = [
     title: "Luxury Wedding Reception",
     category: "Weddings",
     type: "image",
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
+    src: "/media/9A09829E-E3DA-412D-AB22-5580AD15EEB7.jpg",
   },
   {
     title: "Concert Sound Reinforcement",
     category: "Concerts",
     type: "image",
-    src: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=80",
+    src: "/media/IMG_0722.jpg",
   },
   {
     title: "Corporate Gala Night",
     category: "Corporate Events",
     type: "image",
-    src: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
+    src: "/media/IMG_0738.jpg",
   },
   {
     title: "Birthday After Party",
     category: "Birthdays",
     type: "image",
-    src: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80",
+    src: "/media/IMG_0842.jpg",
+  },
+  {
+    title: "Religious Event Celebration",
+    category: "Religious Events",
+    type: "image",
+    src: "/media/IMG_0705.jpg",
+  },
+  {
+    title: "Event Highlight Video",
+    category: "Video",
+    type: "video",
+    src: "/media/VIDEO-2026-07-03-19-47-57.mp4",
   },
 ];
 export const testimonials = [

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { categories } from "@/lib/data";
+import { galleryCategories } from "@/lib/data";
 import { GalleryGrid, Hero, Section } from "@/components/ui";
 export default function Page() {
   const [cat, setCat] = useState("All");
@@ -12,7 +12,7 @@ export default function Page() {
       />
       <Section title="Professional Media Gallery">
         <div className="mb-8 flex flex-wrap gap-3">
-          {["All", ...categories].map((c) => (
+          {["All", ...galleryCategories].map((c) => (
             <button
               onClick={() => setCat(c)}
               className={`rounded-full px-4 py-2 ${cat === c ? "bg-primary text-black" : "bg-white/10"}`}
@@ -22,10 +22,10 @@ export default function Page() {
             </button>
           ))}
         </div>
-        <GalleryGrid />
+        <GalleryGrid category={cat} />
         <p className="mt-6 text-white/60">
-          Click-to-expand lightbox and Cloudinary video assets are ready for
-          dashboard-managed uploads.
+          Click-to-expand lightbox and dashboard-managed uploads are ready for
+          future media expansion.
         </p>
       </Section>
     </>

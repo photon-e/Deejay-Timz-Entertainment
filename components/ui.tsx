@@ -115,7 +115,7 @@ export function Footer() {
               <h3 className="mb-4 font-black text-white">{group.title}</h3>
               <ul className="space-y-3 text-sm">
                 {group.links.map((link) => (
-                  <li key={link.href}>
+                  <li key={`${link.label}-${link.href}`}>
                     <Link
                       href={link.href}
                       className="transition hover:text-primary"
@@ -295,21 +295,37 @@ export function PackageCards() {
     </div>
   );
 }
-export function GalleryGrid() {
+export function GalleryGrid({ category = "All" }: { category?: string }) {
+  const items =
+    category === "All"
+      ? gallery
+      : gallery.filter((item) => item.category === category);
+
   return (
     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-      {gallery.map((g) => (
+      {items.map((g) => (
         <div
           key={g.title}
           className="group overflow-hidden rounded-[2rem] border border-white/10 bg-white/5"
         >
           <div className="overflow-hidden">
-            <img
-              src={g.src}
-              alt={g.title}
-              className="h-72 w-full object-cover transition duration-500 group-hover:scale-110"
-              loading="lazy"
-            />
+            {g.type === "video" ? (
+              <video
+                src={g.src}
+                className="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
+                controls
+                muted
+                playsInline
+                preload="metadata"
+              />
+            ) : (
+              <img
+                src={g.src}
+                alt={g.title}
+                className="h-72 w-full object-cover transition duration-500 group-hover:scale-110"
+                loading="lazy"
+              />
+            )}
           </div>
           <div className="p-5">
             <p className="text-sm font-bold uppercase tracking-[.18em] text-primary">
