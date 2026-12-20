@@ -179,8 +179,8 @@ export function Hero({
   return (
     <section className="relative flex min-h-[88vh] items-center overflow-hidden px-5 pb-14 pt-32 md:pb-20">
       <img
-        src="/media/IMG_0705.jpg"
-        alt="Deejay Timz performing at a live event"
+        src="/media/hero-turntable.jpg"
+        alt="Vinyl turntable and DJ mixer in a dimly lit booth"
         className="absolute inset-0 h-full w-full object-cover object-[center_38%]"
       />
       <div className="absolute inset-0 bg-[linear-gradient(90deg,#050505_0%,rgba(5,5,5,.94)_30%,rgba(5,5,5,.68)_58%,rgba(5,5,5,.28)_100%),linear-gradient(0deg,#050505_0%,transparent_38%)]" />
