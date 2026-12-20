@@ -177,39 +177,33 @@ export function Hero({
   children?: React.ReactNode;
 }) {
   return (
-    <section className="relative flex min-h-[88vh] items-center overflow-hidden px-5 pt-28">
-      <video
-        className="absolute inset-0 h-full w-full object-cover opacity-25"
-        autoPlay
-        muted
-        loop
-        playsInline
-        poster="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1600&q=80"
-      >
-        <source
-          src="https://res.cloudinary.com/demo/video/upload/dog.mp4"
-          type="video/mp4"
-        />
-      </video>
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_25%,rgba(245,197,24,.24),transparent_28%),linear-gradient(110deg,#020202_0%,rgba(0,0,0,.94)_45%,rgba(0,0,0,.52)_100%)]" />
+    <section className="relative flex min-h-[88vh] items-center overflow-hidden px-5 pb-14 pt-32 md:pb-20">
+      <img
+        src="/media/IMG_0705.jpg"
+        alt="Deejay Timz performing at a live event"
+        className="absolute inset-0 h-full w-full object-cover object-[center_38%]"
+      />
+      <div className="absolute inset-0 bg-[linear-gradient(90deg,#050505_0%,rgba(5,5,5,.94)_30%,rgba(5,5,5,.68)_58%,rgba(5,5,5,.28)_100%),linear-gradient(0deg,#050505_0%,transparent_38%)]" />
+      <div className="absolute -left-32 top-1/4 h-96 w-96 rounded-full bg-primary/15 blur-[110px]" />
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         className="relative mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-end"
       >
         <div>
-          <p className="mb-5 inline-flex rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-sm font-bold uppercase tracking-[.22em] text-primary">
+          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-black/35 px-4 py-2 text-xs font-bold uppercase tracking-[.22em] text-primary backdrop-blur-md md:text-sm">
+            <span className="h-2 w-2 rounded-full bg-primary shadow-[0_0_12px_#f5c518]" />
             Premium DJ & Event Entertainment
           </p>
-          <h1 className="max-w-5xl text-5xl font-black leading-[.95] md:text-7xl lg:text-8xl">
+          <h1 className="max-w-5xl text-5xl font-black leading-[.94] tracking-[-.045em] md:text-7xl lg:text-8xl">
             {title}
           </h1>
-          <p className="mt-7 max-w-2xl text-xl leading-8 text-white/75">
+          <p className="mt-7 max-w-2xl text-lg leading-8 text-white/75 md:text-xl">
             {subtitle}
           </p>
           <div className="mt-9 flex flex-wrap gap-4">{children}</div>
         </div>
-        <div className="glass hidden rounded-[2rem] p-6 lg:block">
+        <div className="glass hidden rounded-[2rem] border-white/15 bg-black/40 p-6 lg:block">
           <p className="text-sm uppercase tracking-[.22em] text-white/50">
             Trusted for
           </p>
@@ -217,7 +211,7 @@ export function Hero({
             {stats.map((stat) => (
               <div
                 key={stat}
-                className="rounded-2xl border border-white/10 bg-black/25 p-5 text-2xl font-black text-primary"
+                className="rounded-2xl border border-white/10 bg-white/[.04] p-5 text-2xl font-black text-primary"
               >
                 {stat}
               </div>
